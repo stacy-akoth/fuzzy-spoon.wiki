@@ -1,0 +1,1 @@
+This first project was specially designed for those new to the JavaScript programming and algorithms. Your objective will be both simple and fun: you will build a random quote generator! The quotes will be randomly constructed by assembling different pieces of a sentence.
